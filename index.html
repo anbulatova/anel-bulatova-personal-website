@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal website</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#2347F5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232347F5'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='800'%3E%3C/%3E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap&subset=cyrillic,cyrillic-ext,latin" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip"></a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Home"><span class="logo" aria-hidden="true">&lt;/&gt;</span><span data-i18n="hero.name"></span></a>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:ui.menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav id="nav" class="nav" data-i18n-attr="aria-label:ui.navLabel">
+      <a href="#about" data-i18n="nav.about"></a>
+      <a href="#education" data-i18n="nav.education"></a>
+      <a href="#subjects" data-i18n="nav.subjects"></a>
+      <a href="#interests" data-i18n="nav.interests"></a>
+      <a href="#projects" data-i18n="nav.projects"></a>
+      <a href="#plans" data-i18n="nav.plans"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="tools">
+      <div class="langs" role="group" data-i18n-attr="aria-label:ui.language">
+        <button data-lang="kk" lang="kk" title="Қазақша">KK</button>
+        <button data-lang="ru" lang="ru" title="Русский">RU</button>
+        <button data-lang="en" lang="en" title="English">EN</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" data-i18n-attr="aria-label:ui.theme">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="hello" data-i18n="hero.hello"></p>
+        <h1 data-i18n="hero.name"></h1>
+        <p class="role" data-i18n="hero.role"></p>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <div class="cta">
+          <a class="btn primary" href="#projects" data-i18n="hero.btn1"></a>
+          <a class="btn" href="#contact" data-i18n="hero.btn2"></a>
+        </div>
+      </div>
+      <aside class="idcard" data-i18n-attr="aria-label:card.label">
+        <div class="id-top"><span data-i18n="card.label"></span><span class="chip"></span></div>
+        <div class="id-body">
+          <div class="avatar">
+            <img src="images/anel.jpeg" alt="Фото Анель Булатовой">
+          </div>
+          <dl id="cardFields"></dl>
+        </div>
+        <div class="id-bar" aria-hidden="true"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about"><div class="wrap narrow">
+    <h2 data-i18n="about.title"></h2><div id="aboutText" class="prose"></div>
+  </div></section>
+
+  <section id="education" class="alt"><div class="wrap narrow">
+    <h2 data-i18n="education.title"></h2><ol class="timeline" id="eduList"></ol>
+  </div></section>
+
+  <section id="subjects"><div class="wrap">
+    <h2 data-i18n="subjects.title"></h2><p class="intro" data-i18n="subjects.intro"></p>
+    <dl class="rows" id="subjList"></dl>
+  </div></section>
+
+  <section id="interests" class="alt"><div class="wrap">
+    <h2 data-i18n="interests.title"></h2>
+    <div class="cols">
+      <div><h3 data-i18n="interests.hobbies"></h3><ul class="pills" id="hobbyList"></ul>
+        <h3 data-i18n="interests.extra"></h3><ul class="plain" id="extraList"></ul></div>
+      <div><h3 data-i18n="interests.achievements"></h3><ul class="wins" id="winList"></ul></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <h2 data-i18n="projects.title"></h2><div class="proj" id="projList"></div>
+  </div></section>
+
+  <section id="plans" class="alt"><div class="wrap narrow">
+    <h2 data-i18n="plans.title"></h2><ol class="timeline" id="planList"></ol>
+  </div></section>
+
+  <section id="contact"><div class="wrap contact-grid">
+    <div>
+      <h2 data-i18n="contact.title"></h2>
+      <p class="prose" data-i18n="contact.text"></p>
+      <ul class="plain links" id="linkList"></ul>
+      <div class="privacy"><h3 data-i18n="contact.privacyTitle"></h3><p data-i18n="contact.privacyText"></p></div>
+    </div>
+    <form id="form" novalidate>
+      <label for="fName" data-i18n="contact.name"></label>
+      <input id="fName" name="name" autocomplete="name" maxlength="80">
+      <p class="err" id="eName" role="alert"></p>
+      <label for="fMail" data-i18n="contact.email"></label>
+      <input id="fMail" name="email" type="email" autocomplete="email" maxlength="120">
+      <p class="err" id="eMail" role="alert"></p>
+      <label for="fMsg" data-i18n="contact.message"></label>
+      <textarea id="fMsg" name="message" rows="5" maxlength="1000"></textarea>
+      <p class="err" id="eMsg" role="alert"></p>
+      <button class="btn primary" type="submit" data-i18n="contact.send"></button>
+      <p class="ok" id="fOk" role="status"></p>
+    </form>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><span id="foot"></span></div></footer>
+<noscript><p style="padding:1rem;text-align:center">Please enable JavaScript to view this website. / Сайтты көру үшін JavaScript қосыңыз. / Включите JavaScript для просмотра сайта.</p></noscript>
+
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
