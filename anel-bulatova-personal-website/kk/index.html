@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Личный сайт-портфолио Анель Булатовой, студентки KBTU.">
+  <meta name="theme-color" content="#101827">
+  <title>Anel Bulatova — Personal Portfolio</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Anel Bulatova home"><span class="brand-mark">AB</span><span>Anel Bulatova</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about" data-nav="about">Обо мне</a><a href="#education" data-nav="education">Образование</a>
+      <a href="#subjects" data-nav="subjects">Предметы</a><a href="#interests" data-nav="interests">Интересы</a>
+      <a href="#projects" data-nav="projects">Проекты</a><a href="#plans" data-nav="plans">Планы</a><a href="#contact" data-nav="contact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language">
+        <button type="button" data-language="kk">ҚАЗ</button><button type="button" data-language="ru">РУС</button><button type="button" data-language="en">ENG</button>
+      </div>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch theme">◐</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow" id="hero-role">Студентка KBTU</p>
+        <p class="hero-hello" id="hero-hello">Привет, я</p>
+        <h1 id="hero-name">Анель Булатова</h1>
+        <p class="hero-lead" id="hero-lead"></p>
+        <div class="hero-actions"><a class="button button-primary" id="hero-primary" href="#projects">Мои проекты</a><a class="button button-ghost" id="hero-secondary" href="#contact">Связаться</a></div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar">AB</div><p class="eyebrow" id="card-title">Профиль студентки</p>
+        <ul class="profile-list" id="profile-list"></ul>
+        <div class="card-note">KBTU · Almaty, Kazakhstan</div>
+      </aside>
+      <div class="hero-decoration" aria-hidden="true">01<br>PORTFOLIO</div>
+    </section>
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading"><span class="section-number">01</span><h2 id="about-title">Обо мне</h2></div>
+      <ul class="prose-list" id="about-list"></ul>
+    </section>
+    <section class="content-section section-wrap" id="education">
+      <div class="section-heading"><span class="section-number">02</span><h2 id="education-title">Образование</h2></div>
+      <ul class="timeline" id="education-list"></ul>
+    </section>
+    <section class="content-section section-wrap" id="subjects">
+      <div class="section-heading"><span class="section-number">03</span><h2 id="subjects-title">Предметы</h2></div>
+      <p class="section-intro" id="subjects-intro"></p><ul class="card-grid" id="subjects-list"></ul>
+    </section>
+    <section class="content-section section-wrap" id="interests">
+      <div class="section-heading"><span class="section-number">04</span><h2 id="interests-title">Интересы</h2></div>
+      <div class="three-columns">
+        <article class="info-panel"><h3 id="hobbies-title">Хобби</h3><ul class="tag-list" id="hobbies-list"></ul></article>
+        <article class="info-panel"><h3 id="extra-title">Внеучебная деятельность</h3><ul class="simple-list" id="extra-list"></ul></article>
+        <article class="info-panel"><h3 id="achievements-title">Достижения</h3><ul class="simple-list" id="achievements-list"></ul></article>
+      </div>
+    </section>
+    <section class="content-section section-wrap" id="projects">
+      <div class="section-heading"><span class="section-number">05</span><h2 id="projects-title">Проекты</h2></div>
+      <ul class="card-grid project-grid" id="projects-list"></ul>
+    </section>
+    <section class="content-section section-wrap" id="plans">
+      <div class="section-heading"><span class="section-number">06</span><h2 id="plans-title">Планы</h2></div>
+      <ul class="timeline plans-list" id="plans-list"></ul>
+    </section>
+    <section class="content-section section-wrap contact-section" id="contact">
+      <div class="section-heading"><span class="section-number">07</span><h2 id="contact-title">Контакты</h2></div>
+      <p class="section-intro" id="contact-intro"></p>
+      <div class="contact-layout">
+        <div class="contact-email"><span class="eyebrow">EMAIL</span><a href="mailto:an_bulatova@kbtu.kz">an_bulatova@kbtu.kz</a><p>Kazakh-British Technical University<br>Almaty, Kazakhstan</p></div>
+        <form id="contact-form" class="contact-form">
+          <label id="name-label" for="name">Ваше имя</label><input id="name" name="name" autocomplete="name" required>
+          <label id="email-label" for="email">Ваша почта</label><input id="email" name="email" type="email" autocomplete="email" required>
+          <label id="message-label" for="message">Сообщение</label><textarea id="message" name="message" rows="4" minlength="10" required></textarea>
+          <button class="button button-primary" id="send-label" type="submit">Подготовить письмо</button>
+        </form>
+      </div>
+      <div class="privacy-note"><h3 id="privacy-title">Конфиденциальность</h3><p id="privacy-text"></p></div>
+    </section>
+  </main>
+  <footer class="site-footer section-wrap"><span id="footer-text">© 2026 Анель Булатова</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
